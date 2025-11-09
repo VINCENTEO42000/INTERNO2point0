@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTERNO</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="flex space-between align-center container-1000">
+        <a href="index.html" class="w-50">
+            <img src="asset/Logo.png" alt="logo interno" class="logo">
+        </a>
+
+        <nav class="w-50">
+            <!-- flex ici pour pouvoir manipuler les li -->
+            <ul class="flex space-between">
+                <li><a href="index.html" class="w-20">Home</a></li>
+                <li><a href="Service.html" class="w-20">Service</a></li>
+                <li><a href="projets.html" class="w-20">Projets</a></li>
+                <li><a href="contact.html" class="w-20">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-devis flex ">
+
+
+
+        <section class="container-1000 margin-top-100 w-100">
+            <div class=" margin-bottom-100">
+                <a href="index.html" class="btn-tri">BACK</a>
+            </div>
+        </section>
+
+
+        <section class=" container-1000 margin-bottom-100">
+
+            <div class="w-60 card-devis">
+
+                <h2 class="weight-bolder">Mon devis gratuit</h2>
+                <p class="margin-top-10 margin-bottom-10">Remplissez le formualire ci dessous , décrivez votre projet
+                    nous vous contacterons dans les plus
+                    brefs
+                    délais</p>
+
+                <!-- div contact client -->
+                <div class="flex space-between">
+                    <div class="w-40">
+                        <p>Votre nom client complet</p>
+                        <input type="text" class="margin-top-10" required minlength="10" maxlength="50" size="15" />
+                    </div>
+                    <div class="w-40">
+                        <p>Votre email</p>
+                        <input type="text" class="margin-top-10" required minlength="10" maxlength="50" size="15" />
+                    </div>
+
+                </div>
+
+                
+                <!-- div choix client -->
+                <div>
+
+
+                    <label for="choix">choisir</label>
+                    <br>
+
+                    <select name="type" id="choix">
+                        <option value="">--merci de choisir--</option>
+                        <option value="maison/appartement">maison/appartement</option>
+                        <option value="bureau/commerce">bureau/commerce</option>
+                        <option value="hotel/restaurant">hotel/restaurant</option>
+
+
+                </div>
+
+                <!-- div description du projet -->
+
+                
+                
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="flex align-center margin-bottom-100 margin-top-100 justify-flexstart container-1000-with-gap">
+
+            <div class="w-28">
+                <a href="index.html">
+                    <img src="asset/Logo.png" alt="logo interno">
+                </a>
+                <p class="margin-top-10 margin-bottom-10">Prêt à tout changer? Contactez nous dès aujourd'hui pour
+                    planifier un rendez-vous!</p>
+                <div class="flex space-around align-center">
+                    <a href="">
+                        <img src="asset/facebook.png" class="w-100" alt="facebook">
+                    </a>
+                    <a href="">
+                        <img src="asset/twitter.png" class="w-100" alt="twitter">
+                    </a>
+                    <a href="">
+                        <img src="asset/linkedin.png" class="w-100" alt="linkedin">
+                    </a>
+                    <a href="">
+                        <img src="asset/insta.png" class="w-100" alt="instagram">
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="w-15">
+                <h4 class="weight-bolder">Contact</h4>
+                <p class="margin-top-25">55 rue des coquelicots 69000 LYON</p>
+                <div class="margin-top-25">
+                    <a href="mailto:contact@interno.com">contact@interno.com</a>
+                </div>
+                <div class="margin-top-25">
+                    <a href="tel:04567890">04567890</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer">
+            <div class="flex justify-center">
+                <div class="margin-top-25 margin-bottom-25 w-50">
+                    <p>Copyright © Interno | Designed by Victorflow
+                        Templates - Powered by
+                        Webflow</p>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+
+
+</body>
+
+</html>
